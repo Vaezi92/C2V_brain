@@ -79,6 +79,30 @@ Red marks excluded regions. This visualization applies the exclusion mask to the
 
 White marks locations retained in the supplied datasets. Black includes background, padding, and excluded ventricular/source regions.
 
+## Initial Permeability Estimate
+
+The file [`10ROI_perm_WTM1.mat`](Synthetic_data/10ROI_perm_WTM1.mat) provides an optional spatially varying initial permeability estimate for inverse modeling.
+
+Researchers developing physics-informed neural networks, optimization-based inverse methods, or other reconstruction techniques can use these permeability maps as initial guesses or physical priors to improve permeability and velocity reconstruction.
+
+### File contents
+
+| Variable | Dimensions | Description |
+|---|---|---|
+| `mat_perm_map1` | 480,009 × 4 | Permeability map with Gaussian smoothing (σ = 1) |
+| `mat_perm_map3` | 480,009 × 4 | Permeability map with Gaussian smoothing (σ = 3) |
+
+Each array contains four columns:
+
+- X coordinate (mm)
+- Y coordinate (mm)
+- Z coordinate (mm)
+- Logarithm of permeability (permeability in mm²)
+
+These maps are provided as **initial estimates, not ground-truth permeability fields**. Their use is optional and should be explicitly reported when comparing inverse reconstruction methods.
+
+Spatial alignment, interpolation, and unit conversion may be necessary before applying these maps to the synthetic dataset.
+
 ## Call for methods
 
 We invite approaches that reconstruct velocity from the concentration sequence and explain the assumptions needed for recovery. These are candidate families for comparison, not an established ranking or a claim that every formulation is suitable for this dataset.
