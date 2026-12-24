@@ -115,7 +115,7 @@ A useful contribution should answer:
 4. **How well does it recover velocity?** Evaluate vector and component errors against the CFD reference, not only the fit to concentration.
 5. **Can the result be reproduced?** Provide code, dependencies, configuration, random seeds, hardware, and runtime.
 
-Please [open an issue](https://github.com/Vaezi92/C2V_brain/issues) to propose or discuss a method, or submit a pull request with a reproducible implementation and results. The repository is currently private; participation requires repository access.
+Please [open an issue](https://github.com/Vaezi92/C2V_brain/issues) to propose or discuss a method, or submit a pull request with a reproducible implementation and results.
 
 ## Proposed comparison protocol
 
@@ -138,7 +138,7 @@ Compute this over the declared evaluation mask and split. Report any alternative
 
 ## Download and load
 
-The three CSVs are stored with **Git LFS**. Install [Git LFS](https://git-lfs.com/) before cloning, and authenticate with an account that has access to this private repository.
+The three CSVs are stored with **Git LFS**. Install [Git LFS](https://git-lfs.com/) before cloning.
 
 ```bash
 git lfs install
