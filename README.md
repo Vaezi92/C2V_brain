@@ -97,7 +97,7 @@ Each array contains four columns:
 - X coordinate (mm)
 - Y coordinate (mm)
 - Z coordinate (mm)
-- Logarithm of permeability (permeability in mm²)
+- Base-10 logarithm of permeability, log₁₀(k), with permeability k in mm²
 
 These maps are provided as **initial estimates, not ground-truth permeability fields**. Their use is optional and should be explicitly reported when comparing inverse reconstruction methods.
 
